@@ -28,12 +28,16 @@ La integración y auditoría del panel df_maestro.parquet, junto con el PCA y la
 
 
 #Referencias
+
+
 https://www.healthdata.org/news-events/insights-blog/acting-data/top-mental-health-issues-watch-according-ihme-experts
 https://ghdx.healthdata.org/record/ihme-data/gbd-2023-ckd-1990-2023
 https://data360.worldbank.org/en/indicator/WB_CCKP_TAS?view=map&recentYear=false
 https://www.fao.org/faostat/en/#data/FBS
 
 #Estudios clínicos
+
+
 NIH: https://pmc.ncbi.nlm.nih.gov/articles/PMC9268228/
 Taylor & Francis: https://www.tandfonline.com/doi/abs/10.1080/1028415X.2022.2110188
 https://spiral.imperial.ac.uk/entities/publication/634ec71c-d8fe-4739-ba9f-fd561be96bd3
